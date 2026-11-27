@@ -1,7 +1,7 @@
 {
   "release_id": "MACKDB_PAPER_ALIGNED_STRUCTURE_20261124",
   "script_count": 90,
-  "file_count": 249,
+  "file_count": 250,
   "original_commit": "32416a731605f64e56b9855105d17b5bf73c8b8d",
   "original_script_count": 93,
   "removed_default_script_count": 23,
@@ -45,5 +45,5 @@
   "paper_main_figures": "1-4",
   "paper_supplementary_figures": "S1-S2",
   "paper_access_audit": "2026-11-27: local input replays verified; no configured data deposition endpoint; live query API verified, browser form not verified",
-  "paper_release_publication_status": "2026-11-27: four selected asset identities rechecked; proposed GitHub tag paper-reproducibility-v1; authentication and explicit data authorization pending; no release/assets published"
+  "paper_release_publication_status": "2026-11-27: author explicitly approved four exact-hash Release assets including Figure4 contents; authentication remains missing; no release/assets published"
 }

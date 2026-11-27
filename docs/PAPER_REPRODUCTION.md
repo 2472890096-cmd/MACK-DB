@@ -14,7 +14,7 @@ The [small evidence record](paper/SECTION_3_4_QUERY_EVIDENCE.json) includes the 
 
 The planned GitHub tag is `paper-reproducibility-v1`, with exactly four selected packages: Figure2, Figure3, Figure4 minimized v2 and S1/S2 portable v2. [Selected assets](paper/RELEASE_ASSETS.tsv) lists bytes, SHA256, input manifests, extraction roots and current authorization/access status; [checksums](paper/RELEASE_ASSETS_SHA256SUMS.txt) are ready for asset validation.
 
-The follow-up publication attempt remains **AUTHENTICATION_AND_RIGHTS_BLOCKED**. The local documentation commit has not reached GitHub; there is no published release, asset download link or reviewer endpoint. The server has no usable GitHub write credentials, and the retained whole-package data holds have not been lifted. No download-based validation has run. The commands below describe the already-tested processed-input computations once authorized package files are supplied; their earlier local PASS results do not imply currently downloadable paper inputs.
+The follow-up publication attempt remains **AUTHENTICATION_BLOCKED**. The local documentation commit has not reached GitHub; there is no published release, asset download link or reviewer endpoint. The server has no usable GitHub write credentials. The author has explicitly approved all four selected packages, including the named Figure4 contents; see [the exact-hash authorization](paper/AUTHOR_RELEASE_AUTHORIZATION_20261127.md). No download-based validation has run. The commands below describe the already-tested processed-input computations once authorized package files are supplied; their earlier local PASS results do not imply currently downloadable paper inputs.
 
 ## Access and preparation
 
@@ -157,7 +157,7 @@ The four original compressed SHA256 values and399 logical input members matched;
 
 Figure4's original149-file tar lacked four historical provenance snapshots; the complete153-input local candidate and minimized v2 each reproduced all40 values, maximum difference0. The v2 tar roundtrip verified158 manifest entries. Seven sample tables were projected to unchanged required fields; Wallen retained onlyData5/6 with811116 cells equal. New input identities are declared with old/new SHA; scientific code/HIST checks were not relaxed. The portable S1/S2 v2 was separately unpacked, verified and replayed with identical scientific records.
 
-**This is LOCAL_ARCHIVE_ROUNDTRIP_PASS / LOCAL_STATISTICAL_REPLAY_PASS, not public-download PASS.** No approved deposition endpoint is configured. The original attachment URL attempts also did not yield verified workbook bytes. No new artwork was generated in these checks. See [archive versions and access](paper/DATA_PACKAGES.md), [actual access registry](paper/ARCHIVE_ACCESS_20261127.tsv) and [third-party retrieval](paper/THIRD_PARTY_INPUT_ACQUISITION.md).
+**This is LOCAL_ARCHIVE_ROUNDTRIP_PASS / LOCAL_STATISTICAL_REPLAY_PASS, not public-download PASS.** No published data endpoint is available yet; GitHub Releases has been selected and package publication approved, but server authentication remains incomplete. The original attachment URL attempts also did not yield verified workbook bytes. No new artwork was generated in these checks. See [archive versions and access](paper/DATA_PACKAGES.md), [actual access registry](paper/ARCHIVE_ACCESS_20261127.tsv) and [third-party retrieval](paper/THIRD_PARTY_INPUT_ACQUISITION.md).
 
 ## Earlier recorded validation
 
