@@ -1,44 +1,58 @@
-# Paper input packages and access
+# Paper input packages and actual access status
 
-These local review candidates contain processed research results. **None has been uploaded or assigned a public data URL/DOI.** Their availability is not established by the code repository being public. Review rights, third-party redistribution, metadata and licenses before deposition. No raw reads, models, Sketches, MarkerDBs, production database backup or credentials are proposed for these packages.
+Checked on **27 November 2026** against published code commit `aa4db9adf1328d33a6c264c305833ef254cddf1d`.
+All four original archives were located and their compressed SHA256 and399 logical input members matched. **No public data-archive URL, anonymous reviewer link or data DOI is configured in the checked sources. No data upload occurred.** Existing connected tools and standard deposition configuration locations did not identify an approved GigaDB/Zenodo/Figshare/Dataverse target. Do not describe a local path as a download link.
 
-| Package | Prepared contents | Raw bytes | Compressed bytes | Current state |
-|---|---|---:|---:|---|
-| `Figure2_processed_environment_associations_20261112.tar.gz` |180 associations plus90-row summary and120-row display reference;182 files|1724945736|507859601|Extracted and SHA-verified; data-release review pending|
-| `MACKDB_PAPER_FIGURE3_FINAL_INPUTS_20261112.tar.gz` |Six FINAL unified-R candidates,61-row assertion,scopes,aggregate/support references;15 files|2748328|480745|Extracted and SHA-verified; held row-level data not authorized for Git upload|
-| `MACKDB_PAPER_EXTERNAL_NULL_SUPPORT_INPUTS_20261112.tar.gz` |22 stored1000-iteration outcomes,configs,source-filtered pair records,tested sets,653071-pair rank reference,summary oracles;53 files|242351521|49184060|Local prepared candidate; internal provenance fields need review; no new simulations|
-| `MACKDB_PAPER_FIGURE4_REVIEW_INPUTS_20261112.tar.gz` |149 data/provenance files for Figure4 statistics;4 source/provenance scripts deliberately excluded|360433995|276474987|**Partial review package**; third-party workbooks and metadata need review; remaining source/data access must be checked individually|
+The public [code snapshot](https://github.com/2472890096-cmd/MACK-DB/tree/aa4db9adf1328d33a6c264c305833ef254cddf1d) was actually downloaded into an empty directory and passed its integrity guard. This is a **code-download check**, not a download check of the large paper inputs. The bundled33Run example remains separate from these paper-wide archives.
 
-Archive SHA256 values:
+## Archive identities
 
-```text
-4093c398bc8ae79cdfdab3e64ebfb19c41a65aff0b093b5ef5ccb3b312fcd0f2  Figure2_processed_environment_associations_20261112.tar.gz
-075d197b784022235e297e08860b812a42f1343626136660bbf08c575222655e  MACKDB_PAPER_FIGURE3_FINAL_INPUTS_20261112.tar.gz
-9264fed4a6408c42d141a5ca3ff46b01bb744768f3850ca5c9dee3d525312d23  MACKDB_PAPER_EXTERNAL_NULL_SUPPORT_INPUTS_20261112.tar.gz
-0e16e76c999841fa082dfe7b14772b869b0b6bf7ec33235782a1e1537ebff46d  MACKDB_PAPER_FIGURE4_REVIEW_INPUTS_20261112.tar.gz
-```
+The [access registry](ARCHIVE_ACCESS_20261127.tsv) records each archive's version, bytes, SHA, local validation, release boundary and missing download status. Input/regular-member counts distinguish scientific files from packaging metadata. Original four packages have399 logical files and404 regular members, including five internal README/manifest files.
 
-[DATA_PACKAGE_MANIFEST.tsv](DATA_PACKAGE_MANIFEST.tsv) lists399 logical data paths, sizes, SHA256 and access statuses. This count describes these four packages, not399 files to commit to Git. The Figure4 executed-input audit has153 items; four code/provenance sources are access dependencies, not data payload. No claim of independent anonymity review is made for the unpublished large packages.
+| Archive | Compressed bytes | Logical inputs / regular members | SHA256 |
+|---|---:|---:|---|
+| `Figure2_processed_environment_associations_20261112.tar.gz` | 507,859,601 | 182/184 | `4093c398bc8ae79cdfdab3e64ebfb19c41a65aff0b093b5ef5ccb3b312fcd0f2` |
+| `MACKDB_PAPER_FIGURE3_FINAL_INPUTS_20261112.tar.gz` | 480,745 | 15/16 | `075d197b784022235e297e08860b812a42f1343626136660bbf08c575222655e` |
+| `MACKDB_PAPER_EXTERNAL_NULL_SUPPORT_INPUTS_20261112.tar.gz` | 49,184,060 | 53/55 | `9264fed4a6408c42d141a5ca3ff46b01bb744768f3850ca5c9dee3d525312d23` |
+| `MACKDB_PAPER_FIGURE4_REVIEW_INPUTS_20261112.tar.gz` | 276,474,987 | 149/149 | `0e16e76c999841fa082dfe7b14772b869b0b6bf7ec33235782a1e1537ebff46d` |
+| `MACKDB_PAPER_EXTERNAL_NULL_SUPPORT_INPUTS_PORTABLE_20261127_v2.tar.gz` | 49,157,220 | 53/56 | `aa318ab01f8f65240004b8920cd39cada325205c78451031229ca70d4b65f86a` |
+| `MACKDB_PAPER_FIGURE4_MINIMIZED_V2_20261127.tar.gz` | 273,243,749 | 153/159 | `0315306bd0e8ee2d58f9a15bdb6ddfb34c3f231b5fb46aa25ed70421d0cece74` |
 
-## Layout and checking
+All six are **local preparation candidates**, not published downloads. Four original archives remain unchanged. The two v2 packages are preferred candidates after author release approval; no blanket software/data license is inferred. Anonymous reviewer access is also not configured, and private reviewer URLs must never be committed here.
 
-Figure2 extracts with `figure2/` below the selected data root; see [its input manifest](../../analysis/associations/INPUT_DATA_MANIFEST.tsv). Figure3 extracts with `figure3/`; see [FIGURE3_INPUT_MANIFEST.tsv](FIGURE3_INPUT_MANIFEST.tsv). The external package has `literature/`, `chen_wallen/` and `rank_reference/` directly at its root; extract it **into** `data/paper-inputs/`; see [its manifest](../../analysis/paper_support/INPUT_ARCHIVE_MANIFEST.tsv). These layouts match the implemented replay commands in [PAPER_REPRODUCTION](../PAPER_REPRODUCTION.md).
+## Complete inputs and minimal versions
 
-Figure4 extracts below `figure4/analysis_inputs` and `figure4/project_inputs`. Its runtime configuration must map the original frozen path prefixes to those local roots. The local149-file archive preserves original provenance bytes; it is **not a sanitized ready-to-publish replacement** for all153 dependencies. The validated relocated144-file input setup and complete local source manifest are retained outside Git. Before distribution, review the three publication workbooks, sample/participant-named mapping records and frozen metadata, and resolve the remaining source/data dependencies individually. The required Figure4 statistics sources are now included in the code tree; they are not hidden inside the data archive. Public Run accession identifiers are separately provided in [Figure4B_sequencing_runs.tsv](../../analysis/paper_network_comparison/reference/Figure4B_sequencing_runs.tsv).
+- **Figure2:**180 `.info` tables cover45 environments × species/genus × FastSpar/fastCCLasso, plus90-row statistics and120-row display references. All182 logical members matched. Its184 physical files also include README/manifest metadata. No project support vectors were dropped.
+- **Figure3:**six FINAL candidate tables, the61-row unified-R DKI identity assertion, fixed1571/1570/1568 scopes and aggregate/support references;15 logical inputs plus one internal manifest. Valid zero-candidate projects stay in the scope lists. The DKI replacement is not reapplied.
+- **Original Figure4 review archive:**149 data/provenance inputs. Four historical source snapshots needed by frozen identity checks were missing from that tar; differently hashed portable sources must not impersonate them. The complete local candidate restores exact historical bytes. Two snapshots have exact public fixed-commit identities; two older variants still require author publication confirmation. They are provenance inputs and are not executed as network producers.
+- **Figure4 minimized v2:**153 original/data/provenance inputs plus five metadata files and its manifest. Seven sample crosswalks retain only consumed Run/matrix-coordinate columns; the Wallen workbook retains only Supplementary Data5/6, with811,116 retained cell values checked equal. Eight data files and five companion identity records have explicitly versioned old/new SHA values; original registries are preserved, and the existing HIST/SHA/scientific functions are unchanged. Both full and minimized candidates reproduced40/40 values. The new tar was unpacked into an empty directory and its158 listed members verified.
+- **S1/S2 portable v2:**53 inputs plus README, input manifest and transformation record. Only unused provenance path fields in four data files were normalized; the original absolute source manifest was replaced. Scientific names, numbers, seeds and the original653071-pair network SHA are unchanged. Both existing replays passed from an independently extracted v2 archive. All31 output tables have identical records; one diagnostic table has only a set-iteration row-order difference.
 
-Small code-repository references and synthetic tests do not replace these real input packages. Original third-party tables should be obtained from their cited publishers when redistribution permission is absent; a freely downloadable paper is not automatically a data redistribution license. Arial fonts and held original source code remain outside all four packages.
+## Install and verify when the approved files are supplied
 
-For an approved local download, set `PAPER_PACKAGE_DIR` to the directory containing the exact checked archives. Run from the repository root; use a new empty data destination to avoid replacing earlier files:
+There is currently **no enabled archive-download command**. Once a real approved URL is recorded, download into an empty directory and verify the corresponding compressed SHA above before extracting. HTTP200 alone is insufficient: an HTML challenge is not an Excel/archive input. Do not invent a DOI, URL or publication permission.
+
+For an authorized local copy, set `PAPER_PACKAGE_DIR` to its directory. From the repository root, use a new data destination:
 
 ```bash
 mkdir -p data/paper-inputs
 tar -xzf "$PAPER_PACKAGE_DIR/Figure2_processed_environment_associations_20261112.tar.gz" -C data
 tar -xzf "$PAPER_PACKAGE_DIR/MACKDB_PAPER_FIGURE3_FINAL_INPUTS_20261112.tar.gz" -C data
-tar -xzf "$PAPER_PACKAGE_DIR/MACKDB_PAPER_EXTERNAL_NULL_SUPPORT_INPUTS_20261112.tar.gz" -C data/paper-inputs
+tar -xzf "$PAPER_PACKAGE_DIR/MACKDB_PAPER_FIGURE4_MINIMIZED_V2_20261127.tar.gz" -C data
+tar -xzf "$PAPER_PACKAGE_DIR/MACKDB_PAPER_EXTERNAL_NULL_SUPPORT_INPUTS_PORTABLE_20261127_v2.tar.gz" -C data/paper-inputs
+
+"$MACKDB_PAPER_PYTHON" tools/verify_paper_inputs.py --manifest analysis/associations/INPUT_DATA_MANIFEST.tsv --root data
+"$MACKDB_PAPER_PYTHON" tools/verify_paper_inputs.py --manifest docs/paper/FIGURE3_INPUT_MANIFEST.tsv --root data
+"$MACKDB_PAPER_PYTHON" tools/verify_paper_inputs.py --manifest docs/paper/FIGURE4_MINIMAL_V2_INPUT_MANIFEST.tsv --root data
+"$MACKDB_PAPER_PYTHON" tools/verify_paper_inputs.py --manifest docs/paper/EXTERNAL_PORTABLE_V2_INPUT_MANIFEST.tsv --root data/paper-inputs
 ```
 
-The Figure4 partial review archive is not advertised as a ready-to-run download: metadata review, third-party redistribution and finalized input-prefix mapping must first be resolved. The required B/C/D statistics sources are now bundled with the code. No example here downloads an unpublished URL.
+The original S1/S2 archive instead uses [its original manifest](../../analysis/paper_support/INPUT_ARCHIVE_MANIFEST.tsv); never use the original digest list to validate modified v2 provenance bytes. The combined399-file manifest now includes the actual `figure4/` prefix. Its `archive_install_root` distinguishes extraction roots; verify one package with its designated manifest/root, not all packages against an incompatible single root.
 
-## Submission next step
+For Figure4 v2 the actual portable config is `data/figure4/paper_network_comparison.local.json`. Its `base`, `project_inputs` and rebase values resolve relative to that file. The old frozen path-prefix keys are identity labels, not directories that must exist on the reader's server. [Paper reproduction](../PAPER_REPRODUCTION.md) gives the statistical commands; the package's `RUN_REPRODUCTION.md` supplies its exact configuration. Run only the current repository statistical adapters, not historical source snapshots.
 
-The author must approve the data release, resolve source/font rights, provide reviewer access or deposit the reviewed processed inputs, and record actual persistent download links. Then record the matching immutable Git commit. No GigaDB/Zenodo identifier or formal code Release is assumed here.
+## Third-party inputs and release boundaries
+
+The [acquisition/attribution guide](THIRD_PARTY_INPUT_ACQUISITION.md) records Guo TableS7, Wallen Supplementary Datasets1–11/Data5–6 and the derived Wallen edge table. Primary article notices explicitly identify CC BY4.0; they do not automatically license the whole mixed MACK-DB package. Finite source-file download checks did not obtain verified XLSX bytes (one HTML challenge and one connection failure). Those attachment routes are **DOWNLOAD_NOT_VERIFIED**, not successful fresh downloads. Use the primary article's supplement in a browser and check the exact input identity, or obtain the approved versioned processed package.
+
+Two old provenance-source variants, package-level author release/license decisions and an actual deposition target remain unresolved. No raw FASTQ/SRA, Sketch, MarkerDB, neural model/predictions, production database backup or credential is added to GitHub. All new statistical checks were server-local saved-input replays; **public/reviewer download→verification→statistics remains NOT_RUN_NO_ENDPOINT**. No final artwork was regenerated on27November2026.

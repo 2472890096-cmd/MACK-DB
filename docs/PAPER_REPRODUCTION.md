@@ -1,8 +1,14 @@
 # Reproduce the paper
 
-This guide follows the current `MACKDB_Manuscript.docx`, `MACKDB_Supplementary.docx` and revised supplementary workbook. Their [identities](paper/MANUSCRIPT_BINDING.tsv) were recorded on24November2026; earlier identities remain in Git history. Current scope: Figures1–4/Table1, MethodsS1–S8, FiguresS1/S2 and TablesS1–S4. The manuscript's older code reference is9f4fce7; this branch has additional analysis adapters and evidence. Record the actual checkout with `git rev-parse HEAD`.
+This guide follows the current `MACKDB_Manuscript.docx`, `MACKDB_Supplementary.docx` and revised supplementary workbook. Their [identities](paper/MANUSCRIPT_BINDING.tsv) were recorded on24November2026; earlier identities remain in Git history. Current scope: Figures1–4/Table1, MethodsS1–S8, FiguresS1/S2 and TablesS1–S4. The published code base checked for this access audit is `aa4db9adf1328d33a6c264c305833ef254cddf1d`; record the current checkout commit separately. Record the actual checkout with `git rev-parse HEAD`.
 
 Start from the **fixed processed inputs actually used for the paper**. Neither raw FASTQ nor fresh whole-cohort inference is required for these statistical checks. The separate [real matrix example](../examples/real_bioproject/PRJEB81106/README.md) demonstrates inference, including fresh DKI training. This guide does not substitute saved predictions for training.
+
+## Verified live-service example for §3.4
+
+On27November2026 an exact-pair live search for `Faecalibacterium_prausnitzii` and `Bacteroides_uniformis`, human/gut, species, Any sign and minimum support5 returned one pair. FastSpar support was29 BioProjects, fastCCLasso9 and shared-method support8. PRJNA352220 had FastSpar r=0.5791, P=0.0001 and370 samples; this is not the across-project signed mean0.2757034483. All29 project accessions/r/P/sample counts matched the frozen Figure2 vector by accession after checking vector-position alignment.
+
+The [small evidence record](paper/SECTION_3_4_QUERY_EVIDENCE.json) includes the public search/details GET URLs, exact conditions and input hashes. **LIVE_API_PASS / UI_NOT_VERIFIED**: the isolated browser rendered the homepage but bounded navigation attempts did not complete the visible search form. The live-service check must not be described as a completed click-by-click UI validation. The public API does not expose a database release ID; matching this pair does not establish whole-database version identity.
 
 ## Access and preparation
 
@@ -24,7 +30,8 @@ Extract approved packages below ignored `data/`. Verify them before computation,
 ```bash
 "$MACKDB_PAPER_PYTHON" tools/verify_paper_inputs.py   --manifest analysis/associations/INPUT_DATA_MANIFEST.tsv --root data
 "$MACKDB_PAPER_PYTHON" tools/verify_paper_inputs.py   --manifest docs/paper/FIGURE3_INPUT_MANIFEST.tsv --root data
-"$MACKDB_PAPER_PYTHON" tools/verify_paper_inputs.py   --manifest analysis/paper_support/INPUT_ARCHIVE_MANIFEST.tsv --root data/paper-inputs
+"$MACKDB_PAPER_PYTHON" tools/verify_paper_inputs.py   --manifest docs/paper/EXTERNAL_PORTABLE_V2_INPUT_MANIFEST.tsv --root data/paper-inputs
+"$MACKDB_PAPER_PYTHON" tools/verify_paper_inputs.py   --manifest docs/paper/FIGURE4_MINIMAL_V2_INPUT_MANIFEST.tsv --root data
 ```
 
 Every analysis uses a **new output directory**, stops on validation errors and records input/source hashes. Successful execution is separate from comparison with archived results.
@@ -93,6 +100,7 @@ Copy the real configuration template before editing local roots:
 
 ```bash
 cp -n config/paper_network_comparison.example.json config/paper_network_comparison.local.json
+# Alternative for the exact reviewed v2 package: use data/figure4/paper_network_comparison.local.json directly.
 ```
 
 After the four computations described in that guide:
@@ -137,7 +145,15 @@ Support counts exclude the pair's known source projects. Fractions divide by rem
 
 Figure1 is workflow/site presentation, not an unimplemented cohort statistic. TableS1 contains source taxonomy-mapping decisions; regenerating them requires the cited original third-party inputs and held mapping helpers, not a new inferred mapping. TableS3 is curated evidence for the17 human-gut candidates; code does not independently establish experimental validity. The current final supplementary files are recorded by hash, not silently bundled or substituted. No missing TableS7/S8 generator is asserted.
 
-## Recorded validation
+## 27 November 2026 archive and statistical checks
+
+The four original compressed SHA256 values and399 logical input members matched; package member totals are404 including internal metadata. Local extraction into empty directories and the existing verifiers passed. Figure2 reproduced90 rows/120 display records/1260 checks with maximum difference0; Figure3 reproduced66 main/sensitivity values, including25 species/19 genus Strict All3 and9/8 human-gut candidates. S1 resummarized22000 saved outcomes; S2 reproduced6067/6474 pair rows and the archived support/rank statistics. No simulations were regenerated.
+
+Figure4's original149-file tar lacked four historical provenance snapshots; the complete153-input local candidate and minimized v2 each reproduced all40 values, maximum difference0. The v2 tar roundtrip verified158 manifest entries. Seven sample tables were projected to unchanged required fields; Wallen retained onlyData5/6 with811116 cells equal. New input identities are declared with old/new SHA; scientific code/HIST checks were not relaxed. The portable S1/S2 v2 was separately unpacked, verified and replayed with identical scientific records.
+
+**This is LOCAL_ARCHIVE_ROUNDTRIP_PASS / LOCAL_STATISTICAL_REPLAY_PASS, not public-download PASS.** No approved deposition endpoint is configured. The original attachment URL attempts also did not yield verified workbook bytes. No new artwork was generated in these checks. See [archive versions and access](paper/DATA_PACKAGES.md), [actual access registry](paper/ARCHIVE_ACCESS_20261127.tsv) and [third-party retrieval](paper/THIRD_PARTY_INPUT_ACQUISITION.md).
+
+## Earlier recorded validation
 
 | Route | Actual scope in this task | Status |
 |---|---|---|

@@ -10,6 +10,10 @@ Only named function definitions are loaded; their historical initialization and
 `main()` functions do not run. These two existing scientific sources remain
 byte-identical to the installation-fix baseline.
 
+## Current archive version
+
+The27November2026 portable v2 preserves all scientific values while normalizing unused source paths. Use [its v2 manifest](../../docs/paper/EXTERNAL_PORTABLE_V2_INPUT_MANIFEST.tsv) when verifying that version; the original manifest below applies only to the original20261112 archive. Both were locally unpacked and replayed successfully. Public/reviewer downloads remain unconfigured; see [current access](../../docs/paper/DATA_PACKAGES.md).
+
 ## Dependencies and inputs
 
 Use Python with NumPy, pandas, SciPy and statsmodels. The recorded replay used

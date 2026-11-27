@@ -5,6 +5,10 @@ FastSpar/bootstrap, train a model, or regenerate the historical 720 orders.
 Figure 4 is still named **Figure7** in the input archive. Scientific functions
 and thresholds are unchanged; source-layout adaptations are recorded separately.
 
+## Current archive version
+
+The27November2026 minimized v2 candidate restored four required historical identity snapshots and reduced metadata/workbook sheets; all40 values matched using unchanged statistical functions. The archive has159 regular members, including its manifest; [the external manifest](../../docs/paper/FIGURE4_MINIMAL_V2_INPUT_MANIFEST.tsv) verifies158. Use its relative `figure4/paper_network_comparison.local.json` after extraction. No public download was tested; see [current access and rights](../../docs/paper/DATA_PACKAGES.md).
+
 ## What is available
 
 | Entry | Starting input | Actual validation |

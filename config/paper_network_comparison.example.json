@@ -1,8 +1,8 @@
 {
-  "base": "../data/paper_network_comparison/analysis_inputs",
-  "project_inputs": "../data/paper_network_comparison/project_inputs",
+  "base": "../data/figure4/analysis_inputs",
+  "project_inputs": "../data/figure4/project_inputs",
   "path_rebase": {
-    "/original/archive/analysis": "../data/paper_network_comparison/analysis_inputs",
-    "/original/archive/project_inputs": "../data/paper_network_comparison/project_inputs"
+    "/home/wangmengyang/new_co_abundance_consistency": "../data/figure4/analysis_inputs",
+    "/home/wangmengyang/project": "../data/figure4/project_inputs"
   }
 }
