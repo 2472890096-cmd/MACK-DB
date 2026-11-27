@@ -1,9 +1,21 @@
 # Paper input packages and actual access status
 
 Checked on **27 November 2026** against published code commit `aa4db9adf1328d33a6c264c305833ef254cddf1d`.
-All four original archives were located and their compressed SHA256 and399 logical input members matched. **No public data-archive URL, anonymous reviewer link or data DOI is configured in the checked sources. No data upload occurred.** Existing connected tools and standard deposition configuration locations did not identify an approved GigaDB/Zenodo/Figshare/Dataverse target. Do not describe a local path as a download link.
+All four original archives were located and their compressed SHA256 and399 logical input members matched. **No public data-archive URL, anonymous reviewer link or data DOI is currently available. No data upload occurred.** The earlier audit found no configured GigaDB/Zenodo/Figshare/Dataverse target; this follow-up selects GitHub Releases, subject to authentication and release approval as detailed below. Do not describe a local path as a download link.
 
 The public [code snapshot](https://github.com/2472890096-cmd/MACK-DB/tree/aa4db9adf1328d33a6c264c305833ef254cddf1d) was actually downloaded into an empty directory and passed its integrity guard. This is a **code-download check**, not a download check of the large paper inputs. The bundled33Run example remains separate from these paper-wide archives.
+
+## Selected GitHub Release publication attempt (27 November 2026)
+
+GitHub Releases is now the selected delivery target; the proposed tag is `paper-reproducibility-v1`. It has not been created or reserved. Only one version per paper group is selected: Figure2 original, Figure3 final original, Figure4 minimized v2, and S1/S2 portable v2. See [the four-asset registry](RELEASE_ASSETS.tsv) and [compressed SHA256 checksums](RELEASE_ASSETS_SHA256SUMS.txt). The other two archives remain historical server-side material and are not selected for this release.
+
+All four compressed hashes, sizes and required member paths were checked again against the actual script manifests. Total selected compressed size is830741315bytes (about792.26MiB). The Figure4 package config exists at `figure4/paper_network_comparison.local.json`. Verification roots are `data` for Figures2/3/4 and `data/paper-inputs` for S1/S2. No scientific inputs, algorithms or existing checksums were altered.
+
+Publication is currently **BLOCKED**, not complete. Server `gh` has no authenticated account; the configured Git credential helper returns no available credentials. A normal fast-forward push of the existing local commit failed with `could not read Username for 'https://github.com': terminal prompts disabled`. The GitHub connector has read-only repository access. Public checks found no tag or published release with this name; an authenticated check must also exclude an existing private draft before creation.
+
+The prior data holds remain in force: the Figure2, Figure3 and S1/S2 packages lack explicit whole-package public release approval in the retained evidence. Figure4 also includes two held historical source variants (`02_harmonize_external_taxonomy.py`, `run_fastspar.sh`) and GTDB reference data with release terms pending review. Guo/Wallen article-level CC BY4.0 evidence and attribution instructions remain documented separately. Package integrity or data minimization does not itself confer publication permission.
+
+No draft was created, no asset was uploaded, and no anonymous download or new download-based statistics was performed in this follow-up. The existing local statistical PASS evidence below is retained and is not relabeled as public-download PASS. Authenticate in the server terminal and confirm the specific package rights before proceeding; never place credentials or private reviewer links in this repository.
 
 ## Archive identities
 

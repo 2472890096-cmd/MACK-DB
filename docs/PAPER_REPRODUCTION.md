@@ -10,6 +10,12 @@ On27November2026 an exact-pair live search for `Faecalibacterium_prausnitzii` an
 
 The [small evidence record](paper/SECTION_3_4_QUERY_EVIDENCE.json) includes the public search/details GET URLs, exact conditions and input hashes. **LIVE_API_PASS / UI_NOT_VERIFIED**: the isolated browser rendered the homepage but bounded navigation attempts did not complete the visible search form. The live-service check must not be described as a completed click-by-click UI validation. The public API does not expose a database release ID; matching this pair does not establish whole-database version identity.
 
+## Processed-data release status
+
+The planned GitHub tag is `paper-reproducibility-v1`, with exactly four selected packages: Figure2, Figure3, Figure4 minimized v2 and S1/S2 portable v2. [Selected assets](paper/RELEASE_ASSETS.tsv) lists bytes, SHA256, input manifests, extraction roots and current authorization/access status; [checksums](paper/RELEASE_ASSETS_SHA256SUMS.txt) are ready for asset validation.
+
+The follow-up publication attempt remains **AUTHENTICATION_AND_RIGHTS_BLOCKED**. The local documentation commit has not reached GitHub; there is no published release, asset download link or reviewer endpoint. The server has no usable GitHub write credentials, and the retained whole-package data holds have not been lifted. No download-based validation has run. The commands below describe the already-tested processed-input computations once authorized package files are supplied; their earlier local PASS results do not imply currently downloadable paper inputs.
+
 ## Access and preparation
 
 [DATA_PACKAGES](paper/DATA_PACKAGES.md) lists local prepared archives, sizes, SHA256 and missing download identifiers. [The per-file manifest](paper/DATA_PACKAGE_MANIFEST.tsv) records logical paths and access holds. Obtain the approved data before running the relevant commands. The six required Figure2/4 original sources are now bundled, as recorded in [SOURCE_ACCESS](paper/SOURCE_ACCESS.tsv), and selected by default by their adapters. Other historical/optional sources are separately identified. **There is no public URL for those packages yet.** A path on the author's server is not a download location. Sources/fonts are not hidden inside data packages.
