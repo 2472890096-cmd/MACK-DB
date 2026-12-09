@@ -27,8 +27,9 @@ See [paper reproduction](../../docs/PAPER_REPRODUCTION.md) for data access statu
 The local review archive is
 `Figure2_processed_environment_associations_20261112.tar.gz` (507,859,601 bytes;
 SHA256 `4093c398bc8ae79cdfdab3e64ebfb19c41a65aff0b093b5ef5ccb3b312fcd0f2`).
-It is prepared for author review and has **not** been uploaded or licensed for
-redistribution. The [input metadata manifest](INPUT_DATA_MANIFEST.tsv) records
+The author explicitly approved public distribution of this exact package on
+27 November 2026; it has not yet been uploaded. Preserve the separate project and
+third-party license notices. The [input metadata manifest](INPUT_DATA_MANIFEST.tsv) records
 182 research files (180 association inputs and two small references), with
 relative paths, sizes and SHA256. Once legitimately obtained and extracted,
 check it before running:
@@ -98,7 +99,9 @@ C/D/E points), including the 30 E points. Output files are
 counts. This is statistical reproduction and numeric panel checking, not
 an assertion that the final Arial artwork was regenerated.
 
-From the fixed inputs, global environment-level totals are:
+From the fixed inputs, these totals sum each environment's method-specific pair
+sets across all 45 environments. They are environment–pair records, not
+unique taxon pairs deduplicated across environments:
 
 | Level | FastSpar | fastCCLasso | Common | Union |
 |---|---:|---:|---:|---:|

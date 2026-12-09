@@ -29,7 +29,7 @@ For the upstream FASTQ→Sketch→Query→Profile route, use the separately vali
 
 [Paper reproduction](docs/PAPER_REPRODUCTION.md) provides inputs, commands, outputs and checks for **Figures 2–4, Supplementary Figures S1/S2 and related tables**. The main candidate comparison uses **1,571 BioProjects**, with Strict All3 support for **25 species and 19 genus groups**.
 
-Recorded real-input statistical checks passed on the server; their dates and scope are listed in the linked guide. The required Figure 2/4 statistics are included and used by default; Figure 4B subgroup code is grouped with the other network comparisons. Paper-wide processed-data packages still need separate access; the checkout alone does not yet supply those inputs. See [data access](docs/paper/DATA_PACKAGES.md) and [validation scope](REPRODUCIBILITY.md). Large research data stay outside GitHub.
+The CSBJ preparation branch rechecks the fixed processed inputs used for the paper: Figure 2 environment totals, all 66 Figure 3 statistics, the 40 Figure 4 values, and saved-result summaries for S1/S2 and related tables. See the [dated verification record](docs/paper/CSBJ_VALIDATION_20261209.tsv). These are statistical checks; final figure artwork is a separate step. The four input packages have author approval for public Release distribution, but **their Release and anonymous-download validation are not complete**. See [data access and SHA256](docs/paper/DATA_PACKAGES.md). Large archives belong in Release attachments, outside Git history.
 
 ## Repository guide
 

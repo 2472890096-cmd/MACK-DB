@@ -7,6 +7,8 @@ and thresholds are unchanged; source-layout adaptations are recorded separately.
 
 ## Current archive version
 
+The selected minimized v2 archive has explicit author public-release approval, including the named historical source variants and attributed reference inputs. The [authorization record](../../docs/paper/AUTHOR_RELEASE_AUTHORIZATION_20261127.md) supersedes historical pending-permission notes inside the frozen package; no package bytes or hashes were changed to update those notes.
+
 The27November2026 minimized v2 candidate restored four required historical identity snapshots and reduced metadata/workbook sheets; all40 values matched using unchanged statistical functions. The archive has159 regular members, including its manifest; [the external manifest](../../docs/paper/FIGURE4_MINIMAL_V2_INPUT_MANIFEST.tsv) verifies158. Use its relative `figure4/paper_network_comparison.local.json` after extraction. No public download was tested; see [current access and rights](../../docs/paper/DATA_PACKAGES.md).
 
 ## What is available

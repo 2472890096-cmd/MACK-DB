@@ -1,7 +1,7 @@
 {
   "release_id": "MACKDB_PAPER_ALIGNED_STRUCTURE_20261124",
   "script_count": 90,
-  "file_count": 250,
+  "file_count": 251,
   "original_commit": "32416a731605f64e56b9855105d17b5bf73c8b8d",
   "original_script_count": 93,
   "removed_default_script_count": 23,
@@ -45,5 +45,7 @@
   "paper_main_figures": "1-4",
   "paper_supplementary_figures": "S1-S2",
   "paper_access_audit": "2026-11-27: local input replays verified; no configured data deposition endpoint; live query API verified, browser form not verified",
-  "paper_release_publication_status": "2026-11-27: author explicitly approved four exact-hash Release assets including Figure4 contents; authentication remains missing; no release/assets published"
+  "paper_release_publication_status": "2026-11-27: author explicitly approved four exact-hash Release assets including Figure4 contents; authentication remains missing; no release/assets published",
+  "csbj_reproducibility_update": "2026-12-09: origin/paper-reproducibility baseline; four approved archive identities and fresh local statistics verified; no public assets/download verification; no scientific source changes",
+  "csbj_data_release_tag": "csbj-reproducibility-v1"
 }

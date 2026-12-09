@@ -24,8 +24,8 @@ separate from the optional DKI model interpreter.
 
 [INPUT_ARCHIVE_MANIFEST.tsv](INPUT_ARCHIVE_MANIFEST.tsv) records the required
 processed-data layout, bytes and SHA256. A local candidate archive has been
-assembled, but **no public download URL or data DOI exists yet**. Distribution
-requires author/source-rights review. Do not substitute participant metadata,
+assembled, but **no public download URL or data DOI exists yet**. The author approved public Release distribution of the exact selected portable
+v2 package on 27 November 2026; see the [authorization record](../../docs/paper/AUTHOR_RELEASE_AUTHORIZATION_20261127.md). Do not substitute participant metadata,
 raw reads or an unrelated current database export. Create `data/paper-inputs/` and extract the archive there (it does not contain a `paper-inputs/` prefix). The resulting layout is:
 
 ```text
