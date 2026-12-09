@@ -4,7 +4,7 @@ The candidate contains the scientific workflow, required helpers/configuration, 
 
 No FASTQ/SRA, Sketch, MarkerDB, model/checkpoint, real prediction matrix, database backup or credential is bundled. The33 archived PRJEB81106 Run identifiers are public-accession metadata. Separately approved ERR14036375 FASTQs were downloaded and validated locally, never copied into this repository. The new example includes only their URLs/checksums, a five-row processed Profile,12path-free Query reference rows and small acceptance metadata, within the requested small-test-reference scope. These references do not authorize redistribution of the whole cohort or predictions. Synthetic fixtures remain nonbiological and cannot establish real-cohort performance.
 
-Real six-table candidate snapshots, the accepted61-row R replacement, support details and environment data remain held as recorded by docs/FIGURE3_INPUT_AVAILABILITY.tsv. Concordance supports either the historical baseline plus accepted R replacement or the final-only snapshot entry; never pass an already-replaced table as the old baseline. Full-data instructions remain in frozen_inputs/figure3/README.md and PIPELINE.md.
+The approved six-table final candidates, accepted61-row R assertion and other selected processed inputs are distributed outside Git as [Release attachments](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1). The original docs/FIGURE3_INPUT_AVAILABILITY.tsv remains a historical Git-bundling boundary record, not a current prohibition on the four subsequently approved Release assets. Concordance supports either the historical baseline plus accepted R replacement or the final-only snapshot entry; never pass an already-replaced table as the old baseline. Full-data instructions remain in frozen_inputs/figure3/README.md and PIPELINE.md.
 
 The six required Figure2/4 statistics/selection sources and helpers are included under author authorization dated23November2026, with unchanged original SHA256 and repository-relative adapters. Other historical taxonomy helpers and optional final-artwork chains remain outside this migration, as distinguished in [source access](docs/paper/SOURCE_ACCESS.tsv). Full external validation also requires original study networks, taxonomy resources, frozen manifests and input identities; public accession availability does not automatically confer data redistribution rights.
 
@@ -17,3 +17,11 @@ The genus dataset uses the author-adopted species-name token grouping; see the e
 ## Adopted genus input rule
 
 The author has adopted the original species-name token aggregation, which reproduces all38archived genus rows and folds some GTDB suffix genera. This is not strict complete-GTDB-name grouping. No original matrix or scientific code was changed; no genus rescan or recalculation is requested. See [genus provenance and scope](docs/GENUS_AGGREGATION_STATUS.md). The default runner checks the bundled inputs and original converter directly.
+
+## Public processed-input publication
+
+All four approved processed-input archives and `SHA256SUMS.txt` are published in [csbj-reproducibility-v1](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1). Their public URLs were downloaded without login or saved login cookies, .netrc or proxy credentials and matched the expected byte counts and SHA256 values. The previously accepted statistical results are retained because the input bytes are identical; no statistical analysis, inference, training, simulation or final-figure rendering was repeated in this publication step.
+
+The fixed scientific-code version is [csbj-reproducibility-v1](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1), commit `e6e503c7c34e41bf79857719b42c78809fb2e962`. Later link/status-only documentation commits on `csbj-reproducibility` do not move this tag or change its scientific code.
+
+See [the actual asset registry](docs/paper/RELEASE_ASSETS.tsv) for direct links, bytes, versions and SHA256. Project-wide software licensing and website-source publication remain separate decisions; no additional permission or data DOI is inferred.

@@ -12,7 +12,7 @@ byte-identical to the installation-fix baseline.
 
 ## Current archive version
 
-The27November2026 portable v2 preserves all scientific values while normalizing unused source paths. Use [its v2 manifest](../../docs/paper/EXTERNAL_PORTABLE_V2_INPUT_MANIFEST.tsv) when verifying that version; the original manifest below applies only to the original20261112 archive. Both were locally unpacked and replayed successfully. Public/reviewer downloads remain unconfigured; see [current access](../../docs/paper/DATA_PACKAGES.md).
+The27November2026 portable v2 preserves all scientific values while normalizing unused source paths. Use [its v2 manifest](../../docs/paper/EXTERNAL_PORTABLE_V2_INPUT_MANIFEST.tsv) when verifying that version; the original manifest below applies only to the original20261112 archive. Both were locally unpacked and replayed successfully. Public Release archive downloads now pass anonymous SHA256 verification; see [current access](../../docs/paper/DATA_PACKAGES.md). No reviewer-only link is required.
 
 ## Dependencies and inputs
 
@@ -23,8 +23,7 @@ that the earlier production used this same complete environment. Set
 separate from the optional DKI model interpreter.
 
 [INPUT_ARCHIVE_MANIFEST.tsv](INPUT_ARCHIVE_MANIFEST.tsv) records the required
-processed-data layout, bytes and SHA256. A local candidate archive has been
-assembled, but **no public download URL or data DOI exists yet**. The author approved public Release distribution of the exact selected portable
+processed-data layout, bytes and SHA256. The selected portable v2 archive is a [public Release asset](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1), verified by anonymous download and SHA256. No data DOI is assigned. The author approved public Release distribution of the exact selected portable
 v2 package on 27 November 2026; see the [authorization record](../../docs/paper/AUTHOR_RELEASE_AUTHORIZATION_20261127.md). Do not substitute participant metadata,
 raw reads or an unrelated current database export. Create `data/paper-inputs/` and extract the archive there (it does not contain a `paper-inputs/` prefix). The resulting layout is:
 

@@ -11,7 +11,11 @@ Two separate routes are provided:
 
 The [selected-asset registry](paper/RELEASE_ASSETS.tsv) lists the four exact archive versions, bytes, SHA256, extraction roots and input manifests. All four have [explicit author public-release approval](paper/AUTHOR_RELEASE_AUTHORIZATION_20261127.md), including the selected Figure4 contents. The two older review/legacy alternatives are not selected.
 
-**Public end-to-end status: incomplete.** Server write authentication, Release publication and anonymous asset-download verification are not complete. No working data download URL or data DOI is claimed. [DATA_PACKAGES](paper/DATA_PACKAGES.md) records actual access; [the 9 December verification table](paper/CSBJ_VALIDATION_20261209.tsv) distinguishes local statistical PASS from public-download validation. Do not describe approved local archives as already downloadable.
+**Current input-access status: PUBLISHED + ANONYMOUS_SHA256_VERIFIED.** All four approved processed-input archives and `SHA256SUMS.txt` are published in [csbj-reproducibility-v1](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1). Their public URLs were downloaded without login or saved login cookies, .netrc or proxy credentials and matched the expected byte counts and SHA256 values. The previously accepted statistical results are retained because the input bytes are identical; no statistical analysis, inference, training, simulation or final-figure rendering was repeated in this publication step.
+
+The fixed scientific-code version is [csbj-reproducibility-v1](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1), commit `e6e503c7c34e41bf79857719b42c78809fb2e962`. Later link/status-only documentation commits on `csbj-reproducibility` do not move this tag or change its scientific code.
+
+[DATA_PACKAGES](paper/DATA_PACKAGES.md) gives direct download commands; [the dated verification table](paper/CSBJ_VALIDATION_20261209.tsv) preserves local statistics and separately records the four public archive-identity checks. No data DOI is claimed.
 
 ## Environment and checked inputs
 
@@ -163,6 +167,6 @@ Guo MACK-DB filtering is `abs(r)>=0.3 && P<=0.0001`; Wallen matched filtering is
 
 ## Scientific, presentation and availability boundaries
 
-[The dated execution table](paper/CSBJ_VALIDATION_20261209.tsv) records actual checks and their scope. Local approved-archive extraction, public download, fresh inference and final artwork are different evidence levels. A public-complete submission version must wait until every required package is obtainable and anonymous download/checksum verification succeeds. An unpushed local branch or planned Release is not a public version.
+[The dated execution table](paper/CSBJ_VALIDATION_20261209.tsv) records actual checks and their scope. Local approved-archive extraction, public download, fresh inference and final artwork are different evidence levels. All four selected packages are now publicly obtainable and anonymous checksum verification succeeded. This establishes public input identity for the previously accepted processed-input statistics; it is not a fresh rerun of statistics from the downloaded files. The fixed scientific-code version is [csbj-reproducibility-v1](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1), commit `e6e503c7c34e41bf79857719b42c78809fb2e962`. Later link/status-only documentation commits on `csbj-reproducibility` do not move this tag or change its scientific code.
 
 Figure1 is workflow/site presentation. TableS1 taxonomy decisions and TableS3 curated evidence are documented research outputs, not new experimental validation performed by these commands. The archived §3.4 [live-service evidence](paper/SECTION_3_4_QUERY_EVIDENCE.json) remains dated27November2026: API matching passed then, browser-form completion did not. No production website or database was accessed or changed for this CSBJ replay.

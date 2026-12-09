@@ -2,7 +2,11 @@
 
 Checked on **9 December 2026**. All four selected packages have explicit [author public-release approval](AUTHOR_RELEASE_AUTHORIZATION_20261127.md). They total **830,741,315 bytes**. No scientific input or compressed archive was changed in this update.
 
-**Current public status: NOT PUBLISHED.** The server has no usable GitHub write authentication; the connected GitHub app is read-only. The proposed Release tag is `csbj-reproducibility-v1`; no Release, attachment download URL, reviewer link or data DOI is claimed. [RELEASE_ASSETS.tsv](RELEASE_ASSETS.tsv) is the current access registry; [SHA256 checksums](RELEASE_ASSETS_SHA256SUMS.txt) identify the exact files. Only actual anonymous-download success may change the download-validation status.
+**Current public status: PUBLISHED + ANONYMOUS_SHA256_VERIFIED.** All four approved processed-input archives and `SHA256SUMS.txt` are published in [csbj-reproducibility-v1](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1). Their public URLs were downloaded without login or saved login cookies, .netrc or proxy credentials and matched the expected byte counts and SHA256 values. The previously accepted statistical results are retained because the input bytes are identical; no statistical analysis, inference, training, simulation or final-figure rendering was repeated in this publication step.
+
+The fixed scientific-code version is [csbj-reproducibility-v1](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1), commit `e6e503c7c34e41bf79857719b42c78809fb2e962`. Later link/status-only documentation commits on `csbj-reproducibility` do not move this tag or change its scientific code.
+
+[RELEASE_ASSETS.tsv](RELEASE_ASSETS.tsv) records the actual direct URLs and SHA checks. [SHA256 checksums](RELEASE_ASSETS_SHA256SUMS.txt) identify unchanged compressed bytes. No data DOI or anonymous reviewer-only link is assigned.
 
 ## The four selected versions
 
@@ -33,7 +37,40 @@ Both alternatives remain historical server files. They are not extra Release ass
 
 ## Obtain, check and extract
 
-There is **no live archive-download command yet**. Publishing is blocked by authentication, not by missing selected-package author approval. Once assets are actually published and anonymously verified, the registry will contain their real links. Do not invent a DOI or treat an author's local path as a download URL.
+The following commands download the five actual public attachments without login. Run them from the checkout root in a fresh destination. `curl --disable` ignores curlrc, no authentication/netrc/saved login cookies are supplied, and the inherited proxy route is bypassed. The downloaded checksum file is compared to the protected checkout manifest after sorting; only the four-line order may differ. All four archive hashes are then checked against the protected Git manifest.
+
+```bash
+(
+  set -eu
+  CHECKOUT_ROOT="$PWD"
+  mkdir package_downloads
+  cd package_downloads
+  curl --disable --fail --location --show-error --noproxy '*' \
+    --proto '=https' --proto-redir '=https' --connect-timeout 20 --max-time 1800 \
+    --output 'Figure2_processed_environment_associations_20261112.tar.gz' 'https://github.com/2472890096-cmd/MACK-DB/releases/download/csbj-reproducibility-v1/Figure2_processed_environment_associations_20261112.tar.gz'
+  curl --disable --fail --location --show-error --noproxy '*' \
+    --proto '=https' --proto-redir '=https' --connect-timeout 20 --max-time 1800 \
+    --output 'MACKDB_PAPER_FIGURE3_FINAL_INPUTS_20261112.tar.gz' 'https://github.com/2472890096-cmd/MACK-DB/releases/download/csbj-reproducibility-v1/MACKDB_PAPER_FIGURE3_FINAL_INPUTS_20261112.tar.gz'
+  curl --disable --fail --location --show-error --noproxy '*' \
+    --proto '=https' --proto-redir '=https' --connect-timeout 20 --max-time 1800 \
+    --output 'MACKDB_PAPER_FIGURE4_MINIMIZED_V2_20261127.tar.gz' 'https://github.com/2472890096-cmd/MACK-DB/releases/download/csbj-reproducibility-v1/MACKDB_PAPER_FIGURE4_MINIMIZED_V2_20261127.tar.gz'
+  curl --disable --fail --location --show-error --noproxy '*' \
+    --proto '=https' --proto-redir '=https' --connect-timeout 20 --max-time 1800 \
+    --output 'MACKDB_PAPER_EXTERNAL_NULL_SUPPORT_INPUTS_PORTABLE_20261127_v2.tar.gz' 'https://github.com/2472890096-cmd/MACK-DB/releases/download/csbj-reproducibility-v1/MACKDB_PAPER_EXTERNAL_NULL_SUPPORT_INPUTS_PORTABLE_20261127_v2.tar.gz'
+  curl --disable --fail --location --show-error --noproxy '*' \
+    --proto '=https' --proto-redir '=https' --connect-timeout 20 --max-time 1800 \
+    --output 'SHA256SUMS.txt' 'https://github.com/2472890096-cmd/MACK-DB/releases/download/csbj-reproducibility-v1/SHA256SUMS.txt'
+  diff -u <(LC_ALL=C sort "$CHECKOUT_ROOT/docs/paper/RELEASE_ASSETS_SHA256SUMS.txt") <(LC_ALL=C sort SHA256SUMS.txt)
+  sha256sum -c "$CHECKOUT_ROOT/docs/paper/RELEASE_ASSETS_SHA256SUMS.txt"
+)
+```
+
+Set `PAPER_PACKAGE_DIR="$PWD/package_downloads"` after this block, then follow extraction below. A repeated run refuses an existing `package_downloads` directory. The full registry includes these exact direct asset URLs:
+
+- [Figure2_processed_environment_associations_20261112.tar.gz](https://github.com/2472890096-cmd/MACK-DB/releases/download/csbj-reproducibility-v1/Figure2_processed_environment_associations_20261112.tar.gz) — `4093c398bc8ae79cdfdab3e64ebfb19c41a65aff0b093b5ef5ccb3b312fcd0f2`.
+- [MACKDB_PAPER_FIGURE3_FINAL_INPUTS_20261112.tar.gz](https://github.com/2472890096-cmd/MACK-DB/releases/download/csbj-reproducibility-v1/MACKDB_PAPER_FIGURE3_FINAL_INPUTS_20261112.tar.gz) — `075d197b784022235e297e08860b812a42f1343626136660bbf08c575222655e`.
+- [MACKDB_PAPER_FIGURE4_MINIMIZED_V2_20261127.tar.gz](https://github.com/2472890096-cmd/MACK-DB/releases/download/csbj-reproducibility-v1/MACKDB_PAPER_FIGURE4_MINIMIZED_V2_20261127.tar.gz) — `0315306bd0e8ee2d58f9a15bdb6ddfb34c3f231b5fb46aa25ed70421d0cece74`.
+- [MACKDB_PAPER_EXTERNAL_NULL_SUPPORT_INPUTS_PORTABLE_20261127_v2.tar.gz](https://github.com/2472890096-cmd/MACK-DB/releases/download/csbj-reproducibility-v1/MACKDB_PAPER_EXTERNAL_NULL_SUPPORT_INPUTS_PORTABLE_20261127_v2.tar.gz) — `aa318ab01f8f65240004b8920cd39cada325205c78451031229ca70d4b65f86a`.
 
 For an authorized local copy, put the four files in `PAPER_PACKAGE_DIR`. In that directory first check their compressed identities:
 
@@ -77,4 +114,4 @@ Finite earlier publisher-download attempts did not obtain valid workbook bytes. 
 
 ## Actual verification scope
 
-[CSBJ_VALIDATION_20261209.tsv](CSBJ_VALIDATION_20261209.tsv) records fresh-directory local replay results, input and output identities and limitations. These checks use existing processed results and saved randomization outcomes; no full-cohort inference, new bootstrap/simulation or new DKI training runs. No final paper artwork is generated in this update. **Local statistical PASS does not equal anonymous download PASS or an already public-complete submission release.**
+[CSBJ_VALIDATION_20261209.tsv](CSBJ_VALIDATION_20261209.tsv) records fresh-directory local replay results, input and output identities and limitations. These checks use existing processed results and saved randomization outcomes; no full-cohort inference, new bootstrap/simulation or new DKI training runs. No final paper artwork is generated in this update. **Both evidence levels are now recorded separately:** prior local statistical PASS and current public archive-download/SHA256 PASS. No new statistical rerun or final artwork is claimed by this publication step.

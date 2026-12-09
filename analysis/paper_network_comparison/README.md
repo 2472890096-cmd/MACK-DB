@@ -9,7 +9,7 @@ and thresholds are unchanged; source-layout adaptations are recorded separately.
 
 The selected minimized v2 archive has explicit author public-release approval, including the named historical source variants and attributed reference inputs. The [authorization record](../../docs/paper/AUTHOR_RELEASE_AUTHORIZATION_20261127.md) supersedes historical pending-permission notes inside the frozen package; no package bytes or hashes were changed to update those notes.
 
-The27November2026 minimized v2 candidate restored four required historical identity snapshots and reduced metadata/workbook sheets; all40 values matched using unchanged statistical functions. The archive has159 regular members, including its manifest; [the external manifest](../../docs/paper/FIGURE4_MINIMAL_V2_INPUT_MANIFEST.tsv) verifies158. Use its relative `figure4/paper_network_comparison.local.json` after extraction. No public download was tested; see [current access and rights](../../docs/paper/DATA_PACKAGES.md).
+The27November2026 minimized v2 candidate restored four required historical identity snapshots and reduced metadata/workbook sheets; all40 values matched using unchanged statistical functions. The archive has159 regular members, including its manifest; [the external manifest](../../docs/paper/FIGURE4_MINIMAL_V2_INPUT_MANIFEST.tsv) verifies158. Use its relative `figure4/paper_network_comparison.local.json` after extraction. The selected public archive now passes anonymous download/SHA256 verification; see [current access and rights](../../docs/paper/DATA_PACKAGES.md). This does not repeat the earlier statistical run.
 
 ## What is available
 
@@ -34,7 +34,7 @@ The adapter selects these bundled sources by default and checks the approved
 source SHA256 before execution. `--source` remains an optional override accepting
 only the same pinned bytes for the current release.
 
-The actual input archive still has **no public download identifier**. Code is
+The selected minimized v2 input archive is a [public Release attachment](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1) with verified anonymous download identity. Code is
 included, but the checkout is not a self-contained Figure 4 data distribution.
 Original source files retain historical path defaults/import-time IO; use the
 adapter below rather than running `original/*.py` files directly.
@@ -84,8 +84,7 @@ figure56/                             # frozen Wallen mapping/component evidence
 `project_inputs` contains the two projects' original species abundance/count/
 taxon mapping files, saved FastSpar matrices and required production-command
 evidence. The exact executed-input manifest, including file hashes, is recorded
-in the accompanying publication-preparation audit; publication and download
-packaging are pending. This is not a request for all cohort matrices.
+in the accompanying publication-preparation audit; the selected v2 package is now publicly available with anonymous SHA256 verification. This is not a request for all cohort matrices.
 
 The optional `path_rebase` dictionary maps each **original frozen metadata
 prefix** to its local unpacked root. It is applied in memory to path fields,
@@ -220,8 +219,7 @@ historical comparison manifest; it was added to the isolated input set. Those
 failed preparation logs are preserved externally. No scientific function,
 expected result or source input was changed to obtain PASS.
 
-This validates statistics from existing data. It does not assert that the
-unpublished input archive is already available to another user. The
+The earlier runs validate statistics from existing data. The selected input archive is now publicly downloadable and has separately passed anonymous SHA256 verification; no statistics were rerun during publication. The
 final renderer, `plot_figure7_four_panels.py`, reads existing 52-row plotting
 input/metadata and emits 40 displayed entries. It still needs its original
 layout, protected reference files and Arial fonts, and has no portable CLI.
@@ -235,7 +233,7 @@ only, without private source paths. It is a checking reference, not a
 replacement for statistical input data.
 
 See the [paper reproduction guide](../../docs/PAPER_REPRODUCTION.md) for current
-download/permission gaps and the distinction between fresh statistics and TSV
+download identities and attribution and the distinction between fresh statistics and TSV
 redrawing.
 
 ## Source integration check

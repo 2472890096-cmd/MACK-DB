@@ -21,14 +21,14 @@ The two original scientific sources are now included **byte-for-byte** under
 Use the adapters below, which default to these repository-local files and retain
 all SHA256 checks. The originals preserve historical path defaults for provenance;
 do not run them directly against those paths. The large association inputs remain
-a separate proposed supporting-data archive with no public download identifier yet.
+a separate public Release attachment; its actual URL and anonymous SHA256 verification are recorded in the access guide.
 See [paper reproduction](../../docs/PAPER_REPRODUCTION.md) for data access status.
 
 The local review archive is
 `Figure2_processed_environment_associations_20261112.tar.gz` (507,859,601 bytes;
 SHA256 `4093c398bc8ae79cdfdab3e64ebfb19c41a65aff0b093b5ef5ccb3b312fcd0f2`).
 The author explicitly approved public distribution of this exact package on
-27 November 2026; it has not yet been uploaded. Preserve the separate project and
+27 November 2026; it is now published in [csbj-reproducibility-v1](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1) and its anonymous download matches the frozen SHA256. Preserve the separate project and
 third-party license notices. The [input metadata manifest](INPUT_DATA_MANIFEST.tsv) records
 182 research files (180 association inputs and two small references), with
 relative paths, sizes and SHA256. Once legitimately obtained and extracted,

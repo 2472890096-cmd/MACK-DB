@@ -1,6 +1,6 @@
 # Figure 4 third-party acquisition, attribution and release limitations
 
-Status: LOCAL_CANDIDATE_VALIDATED; NOT_UPLOADED. This is an acquisition guide, not a claim that the data are already deposited. No DOI or reviewer URL has been assigned.
+Status: SELECTED_PACKAGE_PUBLISHED + ANONYMOUS_SHA256_VERIFIED in [csbj-reproducibility-v1](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1). This remains the upstream acquisition/attribution guide. No data DOI or reviewer-only URL has been assigned.
 
 ## Guo et al.: Table S7
 
@@ -30,4 +30,4 @@ The validated candidate contains the necessary network sheets and attribution. T
 
 The old archive omitted four source snapshots required for frozen identity checks. They have been restored in the local candidate with exact expected SHA256. The stage5b2 historical file and genus converter are available byte-for-byte in fixed public Git history; links and hashes appear in `SOURCE_SNAPSHOT_REQUIREMENTS.tsv`. The author explicitly confirmed publication rights for the older `02_harmonize_external_taxonomy.py` and `run_fastspar.sh` snapshots within the selected minimized v2 package on 27 November 2026; see [the exact-package approval](AUTHOR_RELEASE_AUTHORIZATION_20261127.md). They are provenance snapshots, not the executed statistical entry, and must not be replaced by differently hashed portable variants merely to satisfy a check.
 
-The author also approved the selected package's included GTDB metadata and attributed Guo/Wallen inputs. GitHub Releases is the selected target, but authenticated server write access and actual publication/download verification remain incomplete. This specific distribution approval does not select a blanket project software license or remove upstream attribution obligations. Historical package-internal pending notes are retained as frozen provenance and superseded by the dated approval. No archive has been uploaded in this CSBJ preparation yet.
+The author also approved the selected package's included GTDB metadata and attributed Guo/Wallen inputs. The selected package is now published in [csbj-reproducibility-v1](https://github.com/2472890096-cmd/MACK-DB/releases/tag/csbj-reproducibility-v1) and its public archive bytes passed anonymous download/SHA256 verification. This specific distribution approval does not select a blanket project software license or remove upstream attribution obligations. Historical package-internal pending notes are retained as frozen provenance and superseded by the dated approval. The four approved processed archives have been uploaded. Earlier failures to download the original publisher attachments remain historical source-route evidence and are not relabeled as successful publisher downloads.
